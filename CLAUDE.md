@@ -25,17 +25,21 @@ Always run `--test` after editing and confirm `errs=[]`. A single top-level scri
 - `app.html`: the real source (markup, CSS, JS). Contains the placeholder `@@TRIVIA@@` inside `<script type="text/plain" id="trivia-data">`.
 - `trivia.txt`: all trivia questions. Format: `# <key> <Display name>` starts a category; each following line is `question | answer` (split on the last ` | `). Category order in the file is the order of the category buttons. Never put `</script` in it.
 - `index.html`: GENERATED. Content-only page (no doctype/head), which is the shape the Claude Artifact tool expects. Do not edit by hand.
-- `docs/`: GENERATED GitHub Pages site. `index.html` is the same page inside a real `<head>` (title, Open Graph preview tags, apple-touch-icon, manifest for "Add to Home Screen"). The PNGs are only regenerated with `--assets`.
+- `site/`: GENERATED Vercel site. `index.html` is the same page inside a real `<head>` (title, Open Graph preview tags, apple-touch-icon, manifest for "Add to Home Screen"). The PNGs are only regenerated with `--assets`.
+- `docs/`: GENERATED. Only a redirect, so the old GitHub Pages link forwards to the passcode-protected Vercel site. Never put the real site back in `docs/`: the repo is public and Pages has no sign-in.
+- `vercel/middleware.js`: the sign-in gate (source, hand-written; deploy.py uploads it as `middleware.js`).
 
 Icebreaker (`ICE`) and Diving deep (`DEEP`) prompts are JS arrays inside `app.html`, not in `trivia.txt`.
 
 ## Publishing
 
-Live site (what friends use): https://ambienthours.vercel.app (Vercel project `ambienthours`). To ship: `python build.py --test`, then `python deploy.py`, which uploads `docs/` (as `public/`) plus `vercel/middleware.js` through the Vercel API (no CLI or Node needed). It needs a token in `VERCEL_TOKEN` or `~/.vercel-token`; never commit it.
+Live site (what friends use): https://ambienthours.vercel.app (Vercel project `ambienthours`). To ship: `python build.py --test`, then `python deploy.py`, which uploads `site/` (as `public/`) plus `vercel/middleware.js` through the Vercel API (no CLI or Node needed). It needs a token in `VERCEL_TOKEN` or `~/.vercel-token`; never commit it.
 
 The Vercel site is behind a 4-digit passcode gate (`vercel/middleware.js`, server-side). The code is only in the Vercel env var `PARTY_CODE` (set it with `PARTY_CODE=1234 python deploy.py`); never write it into the repo, which is public. Signing in sets an HttpOnly cookie for a year. `og.png`, the icons and the manifest stay public so link previews work. `/logout` signs a device out. Phones may cache the old page for up to ~10 minutes.
 
-The older GitHub Pages copy (https://kpienkawa.github.io/party-talk/, from `main` `/docs` of github.com/KPienkawa/party-talk) only updates on push.
+Sign-in asks for a name too; it is kept in a readable `pt_name` cookie that the app uses as the guest's Talk name. Names are recorded in Upstash Redis (`KV_REST_API_URL`/`KV_REST_API_TOKEN` env vars from connecting the database in the Vercel dashboard; redeploy after connecting). `GET /guests` lists names from the last 12 hours, `POST /guests` checks the current guest in. The app (`pullGuests`) fills empty guest slots on each device once per name, every 15 s. Without the database `/guests` returns `{ok:false}`.
+
+The old GitHub Pages link (https://kpienkawa.github.io/party-talk/, `main` `/docs`) only redirects to the Vercel site.
 
 Mobile support target includes iOS 15 Safari: avoid `light-dark()`, `color-mix()` without a fallback, the standalone `translate` property, and `requestSubmit()` without a fallback. Inputs stay at 16px so iOS doesn't zoom on focus.
 
@@ -50,7 +54,7 @@ The same code runs in two environments and must keep working in both:
    - Collections `playlist`, `topics`, `replies` (one doc per item; replies reference `topic` id; topics carry `last` activity time and `pinned`).
    - Photos upload through `assets` and are stored as asset ids, displayed via `/_blob/<id>`.
    - Viewers without write access get `readOnly = true`, and `applyRO()` disables inputs.
-2. **Standalone / signed-out** (no `window.claude`, or `db` is null): everything falls back to `localStorage` under the `ah:` prefix, and photos become downscaled data URLs. This is the mode friends get from the Netlify link, so data is per device.
+2. **Standalone / signed-out** (no `window.claude`, or `db` is null): everything falls back to `localStorage` under the `ah:` prefix, and photos become downscaled data URLs. This is the mode friends get from the Vercel link, so data is per device (except the guest names above).
 
 `addDoc`/`patchDoc`/`delDoc` hide the difference between the two modes. All shared or stored values go through the `norm`/`NORM.*` sanitizers and are escaped with `esc()` before rendering. Keep that invariant.
 
