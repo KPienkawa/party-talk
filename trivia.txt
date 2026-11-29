@@ -1,40 +1,40 @@
 # animals Animals
-Which animal has the largest brain on Earth? | The sperm whale
-Which is the only bird with nostrils at the tip of its beak? | The kiwi
-Which mammal makes the fattiest milk, at about 60% fat? | The hooded seal
-Which jellyfish can revert to its juvenile polyp stage, making it biologically "immortal"? | Turritopsis dohrnii
+Which animal has the largest brain on Earth: the blue whale, the sperm whale or the African elephant? | The sperm whale
+Which flightless New Zealand bird is the only bird with nostrils at the tip of its beak? | The kiwi
+Which mammal makes the fattiest milk, at about 60% fat: a cow, a hooded seal or a goat? | The hooded seal
+Which sea creature has a species nicknamed "immortal" because it can turn back into its juvenile form? | A jellyfish (Turritopsis dohrnii)
 What protein are rhino horns made of? | Keratin, the same as hair and nails
 Owls can't move their eyes in their sockets. About how far can they turn their heads? | About 270 degrees
-Which animal's teeth are the strongest known biological material? | The limpet
-How does a platypus find prey underwater with its eyes, ears and nose shut? | It senses electric fields with its bill
+Which animal's teeth are the strongest known biological material: a great white shark, a limpet or a beaver? | The limpet, a small sea snail
+A platypus hunts underwater with its eyes, ears and nose shut. What does its bill sense: sound, smell or electricity? | Electricity: it senses the electric fields of its prey
 Where is a male platypus's venom delivered from? | Spurs on its hind legs
-Which mammal is thought to live the longest, sometimes over 200 years? | The bowhead whale
-Which vertebrate may live 250 years or more and only matures at around 150? | The Greenland shark
-What reflective layer behind the retina makes cats' eyes glow in the dark? | The tapetum lucidum
+Which whale can live over 200 years: the bowhead, the humpback or the orca? | The bowhead whale
+Which animal may live 250 years or more: the Greenland shark, the Galápagos tortoise or the koi carp? | The Greenland shark
+What reflective layer behind the retina makes cats' eyes glow in the dark? (Hint: its Latin name means "bright tapestry") | The tapetum lucidum
 Mantis shrimp have up to how many types of colour receptor? (Humans have three.) | Up to 16
-Which lizards have bright green blood? | Green-blooded skinks of New Guinea
-Horseshoe crab blood is harvested to test medicines and vaccines for what? | Bacterial toxins (endotoxins)
-What is the word for animals most active at dawn and dusk? | Crepuscular
+Some lizards in New Guinea have blood of what unusual colour? | Bright green
+Horseshoe crab blood, used to test vaccines, is famously what colour? | Blue
+Nocturnal means active at night. What's the word for animals most active at dawn and dusk? (Hint: it starts with C) | Crepuscular
 Which bird has the largest wingspan of any living bird? | The wandering albatross
 What is the only mammal covered in scales? | The pangolin
 How do frogs use their eyes to help them swallow? | They pull their eyeballs down to push food toward the throat
 What are sharks' skeletons made of? | Cartilage
-What are the electricity-sensing pores on a shark's snout called? | The ampullae of Lorenzini
+Sharks have tiny pores on their snouts. What do they sense? | Electric fields (the pores are the ampullae of Lorenzini)
 What does a hagfish release when it's grabbed by a predator? | Huge amounts of slime
 In a clownfish group, what happens when the dominant female dies? | The largest male turns female
-Some whiptail lizard species are all female. How do they reproduce? | Parthenogenesis (unfertilised eggs)
+Some whiptail lizard species have no males at all. How do they have babies? | Their eggs develop without being fertilised (parthenogenesis)
 About how long is a giraffe's tongue? | About 45 to 50 cm (18 to 20 inches)
 Common swifts can stay in the air without landing for up to how long? | About ten months
-What is the see-through "third eyelid" many animals have called? | The nictitating membrane
-Which animal has the largest known genome of any animal, about 30 times the size of ours? | The lungfish
+What is the see-through "third eyelid" of cats, birds and sharks called? (Hint: the first word rhymes with "irritating") | The nictitating membrane
+Which animal has a genome about 30 times the size of ours: the lungfish, the chimpanzee or the honeybee? | The lungfish
 How many thumbs does a koala have on each front paw? | Two
 What is the bottom half of a turtle's shell called? | The plastron
-What is the tongue-like ribbon of tiny teeth that snails use to scrape food? | The radula
+Snails scrape up food with a tongue-like ribbon covered in what? | Thousands of tiny teeth (the radula)
 About what share of an octopus's neurons are in its arms rather than its brain? | About two thirds
-What do chameleons rearrange in their skin to change colour? | Tiny reflective nanocrystals
+Chameleons don't change colour with pigment. What do they rearrange in their skin: tiny crystals, oil droplets or hairs? | Tiny reflective crystals
 What are hippos' closest living relatives? | Whales and dolphins
-Besides other elephants, what are elephants' closest living relatives? | Hyraxes and sea cows (manatees, dugongs)
-Birds are the living descendants of which group of dinosaurs? | Theropods
+Besides other elephants, which is the elephant's closest living relative: the manatee, the rhino or the hippo? | The manatee (along with dugongs and hyraxes)
+Birds are living dinosaurs. Which is the closer relative of a chicken: T. rex or Triceratops? | T. rex
 Axolotls can regrow limbs. What else can they regenerate? | Spinal cord, and parts of the heart and brain
 What makes the glass frog famous? | Its see-through belly skin shows its organs
 Which fish walks on its fins across mudflats and breathes through its skin? | The mudskipper
@@ -42,7 +42,7 @@ About how many volts can an electric eel discharge? | Up to about 860 volts
 Which animal has the densest fur, about a million hairs per square inch? | The sea otter
 About what percentage of a jellyfish is water? | About 95%
 How does a starfish eat a mussel? | It pushes its stomach out of its body and digests the mussel in its shell
-Which tiny mammal's heart can beat over 1,000 times a minute? | The Etruscan (pygmy) shrew
+Which tiny mammal's heart can beat over 1,000 times a minute: a shrew, a bat or a mouse? | A shrew (the Etruscan pygmy shrew)
 What does a camel's hump actually store? | Fat, not water
 How many hearts does an octopus have, and what does each do? | Three: two pump blood through the gills, one to the body
 Why is octopus blood blue? | It carries oxygen with copper-based hemocyanin instead of iron
@@ -61,17 +61,17 @@ Which land mammal has the longest pregnancy, about 22 months? | The elephant
 Which country borders both the Atlantic and the Indian Oceans? | South Africa
 Which two countries tie for the most land neighbours, with 14 each? | China and Russia
 What is the world's largest landlocked country? | Kazakhstan
-Name one of the world's two doubly landlocked countries. | Liechtenstein or Uzbekistan
+Liechtenstein is one of two doubly landlocked countries. Name the other one, in Central Asia. (Hint: it ends in -stan) | Uzbekistan
 What is the deepest known point in the ocean called? | The Challenger Deep, in the Mariana Trench
 Which country has three capital cities? | South Africa (Pretoria, Cape Town, Bloemfontein)
-What is the capital of Kazakhstan? | Astana
+Astana is the capital of which Central Asian country? | Kazakhstan
 Lake Titicaca sits on the border of which two countries? | Peru and Bolivia
-Which is the highest seat of government in the world, at about 3,600 m? | La Paz, Bolivia
+Which South American city, at about 3,600 m, is the highest seat of government in the world? | La Paz, Bolivia
 Which country has the longest coastline in the world? | Canada
 Which major river crosses the equator twice? | The Congo
 What is the largest country lying entirely within Europe? | Ukraine
-Which sea has no land coastline at all? | The Sargasso Sea
-What has been the capital of Myanmar since 2006? | Naypyidaw
+Which sea has no land coastline at all? It's named after a floating seaweed. | The Sargasso Sea
+Which Asian country moved its capital from Yangon to the brand-new city of Naypyidaw in 2006? | Myanmar
 Which Scandinavian country is not on the Scandinavian Peninsula? | Denmark
 The rock-cut city of Petra is in which country? | Jordan
 Which country has the most UNESCO World Heritage Sites? | Italy
@@ -79,18 +79,18 @@ Which African country has the largest population? | Nigeria
 Which country has coastline on both the Caspian Sea and the Persian Gulf? | Iran
 The Danube empties into which sea? | The Black Sea
 What is the largest island in the Mediterranean? | Sicily
-Which two US states each border eight other states? | Tennessee and Missouri
+Two US states border eight other states each. One is Tennessee. What's the other? | Missouri
 What is the southernmost national capital in the world? | Wellington
-Mount Elbrus, Europe's highest peak, is in which range? | The Caucasus
+Mount Elbrus, Europe's highest peak, is in which country? | Russia (in the Caucasus)
 Angkor Wat is in which country? | Cambodia
 What is the narrow strip of land joining North and South America called? | The Isthmus of Panama
 After Brazil, which is South America's largest country by area? | Argentina
 Which country was formerly called Ceylon? | Sri Lanka
 Which country was formerly called Siam? | Thailand
 What is the capital of Western Australia? | Perth
-Which channel separates Madagascar from mainland Africa? | The Mozambique Channel
+Which channel separates Madagascar from Africa? It's named after the country on the other side. | The Mozambique Channel
 Which country has the world's largest Muslim population? | Indonesia
-What is the capital of British Columbia? | Victoria
+The capital of British Columbia shares its name with a queen. What is it? | Victoria
 Which microstate is completely surrounded by Italy, besides Vatican City? | San Marino
 What is the capital of Nigeria? | Abuja
 Which desert covers much of Mongolia and northern China? | The Gobi
@@ -105,13 +105,13 @@ Easter Island belongs to which country? | Chile
 Which island nation lies between Sicily and North Africa? | Malta
 The Three Gorges Dam is on which river? | The Yangtze
 The Faroe Islands are part of which kingdom? | Denmark
-What is the capital of Bhutan? | Thimphu
+Thimphu is the capital of which Himalayan kingdom, known for measuring Gross National Happiness? | Bhutan
 What is the second-highest mountain in the world? | K2
-What is the largest country in the world with no permanent rivers? | Saudi Arabia
-What is the capital of Mongolia? | Ulaanbaatar
+What is the largest country with no permanent rivers? (Hint: it's on the Arabian Peninsula) | Saudi Arabia
+Ulaanbaatar is the capital of which country? | Mongolia
 Point Nemo in the Pacific is the farthest place on Earth from what? | Land
 # tv TV & movies
-Which film was the first to win all five major Oscars (Picture, Director, Actor, Actress, Screenplay)? | It Happened One Night (1934)
+Which 1934 Clark Gable comedy was the first film to win all five major Oscars? | It Happened One Night
 Name one of the three films tied for the most Oscars, with 11. | Ben-Hur, Titanic, or The Return of the King
 Who is the only performer to win Best Actress four times? | Katharine Hepburn
 In Twin Peaks, who does Agent Cooper dictate his tapes to? | Diane
@@ -120,12 +120,12 @@ What is the strip club called in The Sopranos? | The Bada Bing
 Which film opens with the line "I believe in America"? | The Godfather
 Who directed Parasite? | Bong Joon-ho
 Which fried chicken chain fronts Gus Fring's operation in Breaking Bad? | Los Pollos Hermanos
-What is the diner called in Twin Peaks? | The Double R Diner
+In Twin Peaks, what is the diner where Agent Cooper orders cherry pie and "damn fine" coffee? (Hint: one letter of the alphabet, said twice) | The Double R Diner
 Who composed the scores for Jaws, Star Wars and Jurassic Park? | John Williams
 What is the spaceship called in Alien (1979)? | The Nostromo
 In which city is The Wire set? | Baltimore
 What is the college called in Community? | Greendale Community College
-Which film won the very first Academy Award for Best Picture? | Wings (1927)
+Which 1927 silent film about World War I fighter pilots won the very first Best Picture Oscar? | Wings
 Who directed Moonlight? | Barry Jenkins
 Which Wes Anderson film is set in the fictional Republic of Zubrowka? | The Grand Budapest Hotel
 What is Don Draper's real name in Mad Men? | Dick Whitman
@@ -137,11 +137,11 @@ In Severance, which department does Mark work in? | Macrodata Refinement
 What is the family company called in Succession? | Waystar Royco
 Where is the resort in the first season of The White Lotus? | Maui, Hawaii
 Which film has the line "I'll have what she's having"? | When Harry Met Sally
-Who directed Portrait of a Lady on Fire? | Céline Sciamma
+Portrait of a Lady on Fire is set on an island off the coast of which country? | France (Brittany)
 What is Rick's nightclub called in Casablanca? | Rick's Café Américain
-Which three casinos are robbed in Ocean's Eleven (2001)? | The Bellagio, the Mirage and the MGM Grand
+Which Las Vegas casino, famous for its dancing fountains, is the big target in Ocean's Eleven (2001)? | The Bellagio
 Martin Scorsese's 1995 film Casino is set in which city? | Las Vegas
-In which country is the casino in Casino Royale (2006)? | Montenegro
+In Casino Royale (2006), Bond plays poker in which country: Monaco, Montenegro or Malta? | Montenegro
 In Spirited Away, what new name does Yubaba give Chihiro? | Sen
 What is the town called in Stranger Things? | Hawkins, Indiana
 Which show follows the start-up Pied Piper? | Silicon Valley
@@ -165,24 +165,24 @@ Which mockumentary follows the British heavy metal band St. Hubbins and Tufnel p
 # lit Literature
 Which novel is narrated by the unnamed second Mrs de Winter? | Rebecca
 "So we beat on, boats against the current" ends which novel? | The Great Gatsby
-What is the fictional Mississippi county where many Faulkner novels are set? | Yoknapatawpha County
+What is Faulkner's fictional Mississippi county? (Hint: it starts with Y and is famously hard to spell) | Yoknapatawpha County
 Who wrote The Remains of the Day? | Kazuo Ishiguro
 In which fictional town is One Hundred Years of Solitude set? | Macondo
 What is the name of Ahab's ship? | The Pequod
 What is Mr. Rochester's house called in Jane Eyre? | Thornfield Hall
-What is the subtitle of Middlemarch? | A Study of Provincial Life
+Which author wrote Middlemarch under a man's pen name? | George Eliot (Mary Ann Evans)
 Who wrote The Waste Land? | T. S. Eliot
 Finish Anna Karenina's first line: "Happy families are all alike..." | "...every unhappy family is unhappy in its own way"
 What is the boarding school called in Never Let Me Go? | Hailsham
 Which novel is narrated by Humbert Humbert? | Lolita
 Who wrote The Master and Margarita? | Mikhail Bulgakov
-Who narrates The Secret History? | Richard Papen
+Who wrote The Secret History, about classics students at a Vermont college who commit murder? | Donna Tartt
 In which Sally Rooney novel are Marianne and Connell the leads? | Normal People
 Who wrote To the Lighthouse? | Virginia Woolf
 Who wrote "Do not go gentle into that good night"? | Dylan Thomas
 Which Brontë sister wrote The Tenant of Wildfell Hall? | Anne
 What is the regime called in The Handmaid's Tale? | Gilead
-Which Joan Didion collection includes the essay "Goodbye to All That"? | Slouching Towards Bethlehem
+Joan Didion's essay "Goodbye to All That" is about leaving which city? | New York
 Which Didion memoir is about the year after her husband's death? | The Year of Magical Thinking
 Who wrote Invisible Man (1952)? | Ralph Ellison
 Which novel opens "Today, Mother died. Or maybe yesterday"? | The Stranger, by Albert Camus
@@ -201,7 +201,7 @@ Who was the first woman to win the Pulitzer Prize for Fiction? | Edith Wharton (
 What was Toni Morrison's first novel? | The Bluest Eye
 Which Murakami novel follows Aomame and Tengo? | 1Q84
 Besides Poirot, which detective did Agatha Christie create? | Miss Marple
-On what date is Ulysses set, now celebrated as Bloomsday? | 16 June 1904
+Bloomsday, every 16 June, celebrates the day on which which novel is set? | Ulysses, by James Joyce
 Which Brontë sister published as Currer Bell? | Charlotte
 Who wrote White Teeth? | Zadie Smith
 Who wrote Station Eleven? | Emily St. John Mandel
@@ -217,37 +217,37 @@ What is Jay Gatsby's real name? | James Gatz
 # weird Weird random
 What is the groove between your nose and upper lip called? | The philtrum
 What is the smooth patch of skin between your eyebrows called? | The glabella
-What is the hollow at the back of the knee called? | The popliteal fossa
-What is the metal band that holds the eraser on a pencil called? | A ferrule
-What is the dimple in the bottom of a wine bottle called? | A punt
+What's the medical name for the hollow behind your knee: the popliteal fossa or the patellar crease? | The popliteal fossa
+What is the metal band that holds the eraser on a pencil called: a ferrule, a grommet or a collet? | A ferrule
+What is the dimple in the bottom of a wine bottle called: a punt, a pit or a well? | A punt
 What is the little plastic table in a pizza box called? | A pizza saver
-What is the fear of the number 666 called? | Hexakosioihexekontahexaphobia
-Which 15-letter English word has no repeated letters? | Uncopyrightable
-What is the Barnum effect? | Believing vague personality descriptions were written just for you
-What is it called when a word loses meaning after you repeat it? | Semantic satiation
-What is the opposite of déjà vu, when something familiar suddenly feels strange? | Jamais vu
-What is the word for the shiver you get from a moving piece of music? | Frisson
+Hexakosioihexekontahexaphobia is the fear of which number? | 666
+Which 15-letter word has no repeated letters? (Hint: it describes something you can't legally protect as your own work) | Uncopyrightable
+What's it called when you believe a vague horoscope was written just for you? It's named after a famous circus showman. | The Barnum effect
+What is it called when a word loses its meaning after you repeat it? (Hint: semantic s________) | Semantic satiation
+Déjà vu means "already seen". What's the term for something familiar suddenly feeling strange? (Hint: French for "never seen") | Jamais vu
+What is the word for the shiver you get from a moving piece of music? (Hint: it's French, and starts with F) | Frisson
 What do all the numbers on a roulette wheel add up to? | 666
-What is the house edge on an American double-zero roulette wheel? | About 5.26%
-What is the house edge on a European single-zero wheel? | About 2.7%
+Which roulette wheel gives the casino a bigger edge: American (0 and 00) or European (just 0)? | American: about 5.26%, versus about 2.7%
+How many numbered pockets are on a European roulette wheel? | 37 (0 to 36)
 In blackjack, what is the dealer's face-down card called? | The hole card
 In Texas hold'em, what are the two forced bets before the cards are dealt? | The small blind and the big blind
 In craps, which two numbers win on the come-out roll? | 7 and 11
 What are the odds of rolling a 7 with two dice? | 1 in 6
-How many different five-card poker hands are possible from one deck? | 2,598,960
-Which three face cards are drawn in profile, the "one-eyed" cards? | The jack of spades, jack of hearts and king of diamonds
+About how many different five-card poker hands are possible: 2.6 thousand, 2.6 million or 2.6 billion? | About 2.6 million (2,598,960)
+Three face cards are drawn in profile, the "one-eyed" cards. Two are jacks. What's the third? | The king of diamonds
 What is the official name of the Monopoly man? | Rich Uncle Pennybags (now Mr. Monopoly)
 The streets on the classic US Monopoly board come from which city? | Atlantic City
 What was one of the first items ever sold on eBay? | A broken laser pointer
 What was the first video uploaded to YouTube? | "Me at the zoo"
 Which company was originally called BackRub? | Google
 What did Jeff Bezos originally want to call Amazon? | Cadabra
-In which year was the first email sent? | 1971
+In which decade was the first email sent? | The 1970s (1971)
 Which is the only planet in our solar system not named after a god? | Earth
 About how long does sunlight take to reach Earth? | About 8 minutes and 20 seconds
 Which metal is liquid at room temperature? | Mercury
 What does the D in D-Day stand for? | Just "day". It marked the date of an operation
-What is the official name for the blob of toothpaste on a brush? | A nurdle
+What is the official name for the blob of toothpaste on a brush: a nurdle, a dollop or a smidge? | A nurdle
 What is the national animal of Wales? | The red dragon
 Bubble wrap was first invented as what? | Textured wallpaper
 Play-Doh was first sold as what? | Wallpaper cleaner
@@ -265,41 +265,41 @@ What is the word for the earthy smell after rain? | Petrichor
 What is the fear of long words, ironically, called? | Hippopotomonstrosesquippedaliophobia
 Which letter appears in no US state name? | Q
 Lobster was once so cheap in colonial America it was fed to whom? | Prisoners and servants
-What do the two Ms in M&M's stand for? | Mars and Murrie
+What do the two Ms in M&M's stand for? (Hint: one is the candy company) | Mars and Murrie
 # nyc New York City
-What was JFK Airport's original name? | Idlewild Airport
+What was JFK Airport called before 1963? (Hint: it sounds like lazing around) | Idlewild Airport
 Which was the first bridge to use steel-wire suspension cables? | The Brooklyn Bridge
-Who designed the Brooklyn Bridge? | John A. Roebling
+In 1884, P. T. Barnum marched what across the Brooklyn Bridge to show it was safe? | Elephants, 21 of them
 Who effectively oversaw the Brooklyn Bridge's completion after her husband fell ill? | Emily Warren Roebling
 In which year did the NYC subway open? | 1904
 Which borough was a separate city until 1898? | Brooklyn
-Which Dutch director-general surrendered New Amsterdam to the English in 1664? | Peter Stuyvesant
+Which peg-legged Dutch leader surrendered New Amsterdam to the English in 1664? (Hint: a top Manhattan high school is named after him) | Peter Stuyvesant
 New Amsterdam was renamed New York after whom? | The Duke of York (later King James II)
 Which street is named after a defensive barrier built by the Dutch? | Wall Street
 Brooklyn's name comes from which Dutch town? | Breukelen
 Which 1911 factory fire led to major workplace safety laws? | The Triangle Shirtwaist Factory fire
 Which Village park was once a potter's field? | Washington Square Park
-What is the tallest residential building in the Western Hemisphere? | Central Park Tower
+What is the tallest residential building in the Western Hemisphere? (Hint: it's on Billionaires' Row, named after the park) | Central Park Tower
 Which street is nicknamed Billionaires' Row? | 57th Street
-Who sculpted Fearless Girl? | Kristen Visbal
-Which museum is housed in Andrew Carnegie's former mansion? | The Cooper Hewitt, Smithsonian Design Museum
+When Fearless Girl was installed in 2017, which famous statue was she staring down? | The Charging Bull
+Andrew Carnegie's mansion now holds a Smithsonian museum of what: design, money or music? | Design (the Cooper Hewitt)
 Which museum has a 94-foot blue whale model hanging from the ceiling? | The American Museum of Natural History
 Which museum holds Van Gogh's The Starry Night? | MoMA
 Which branch of the Met shows medieval art in Fort Tryon Park? | The Met Cloisters
 Which gilded figure from Greek myth floats above the Rockefeller Center rink? | Prometheus
 How tall is One World Trade Center, and why that number? | 1,776 feet, for the year of independence
-Who designed the Oculus at the World Trade Center? | Santiago Calatrava
+Santiago Calatrava said the Oculus at the World Trade Center looks like what, released from a child's hands? | A bird (a dove)
 Which famous nightclub opened on West 54th Street in 1977? | Studio 54
-Which hotel hosted Dorothy Parker's Round Table? | The Algonquin
+Which Midtown hotel hosted Dorothy Parker's Round Table, and has kept a resident cat for decades? | The Algonquin
 Which hotel was home to Patti Smith, Leonard Cohen and Janis Joplin? | The Chelsea Hotel
 In which bar did the 1969 uprising for gay rights begin? | The Stonewall Inn
-On which island do the ruins of a 19th-century smallpox hospital stand? | Roosevelt Island
-Which is NYC's largest park, more than three times the size of Central Park? | Pelham Bay Park
+The ruins of a 19th-century smallpox hospital stand on which East River island, reachable by tram? | Roosevelt Island
+NYC's largest park, three times the size of Central Park, is in the Bronx and shares its name with the last stop on the 6 train. What is it? | Pelham Bay Park
 Which borough is the Wu-Tang Clan from? | Staten Island
 Which Brooklyn neighbourhood did the Notorious B.I.G. grow up in? | Bedford-Stuyvesant (Clinton Hill)
 Hip-hop is traced to a 1973 party at 1520 Sedgwick Avenue in which borough? | The Bronx
 Which Little Italy pizzeria, from 1905, is called America's first? | Lombardi's
-Which Houston Street shop has sold smoked fish and lox since 1914? | Russ & Daughters
+Which Houston Street shop, still family-run, has sold lox and smoked fish since 1914? (Hint: "____ & Daughters") | Russ & Daughters
 What is in an egg cream? | Milk, seltzer and chocolate syrup. No egg, no cream
 Which bakery invented the Cronut? | Dominique Ansel Bakery
 Which main subway line never enters Manhattan? | The G
@@ -311,24 +311,24 @@ In which building did John Lennon live? | The Dakota
 Which landmark did Jackie Kennedy help save from demolition in the 1970s? | Grand Central Terminal
 The demolition of which station in 1963 led to NYC's landmarks law? | The original Penn Station
 Which mayor, with an airport named after him, led the city from 1934 to 1945? | Fiorello La Guardia
-What was Times Square called before 1904? | Longacre Square
+What was Times Square called before the New York Times moved there in 1904? (Hint: ____acre Square) | Longacre Square
 Who was elected mayor of New York City in 2025? | Zohran Mamdani
 What does DUMBO stand for? | Down Under the Manhattan Bridge Overpass
 What are the names of the two lions outside the New York Public Library? | Patience and Fortitude
 Which Art Deco tower has steel eagle gargoyles and a gleaming crown? | The Chrysler Building
 Which Coney Island company hosts the Fourth of July hot dog eating contest? | Nathan's Famous
-Which 1811 plan laid out Manhattan's street grid? | The Commissioners' Plan
+In which year was Manhattan's street grid planned: 1811, 1861 or 1901? | 1811 (the Commissioners' Plan)
 How do New Yorkers pronounce Houston Street? | HOW-ston
 # food Food
-Which country produces the most saffron? | Iran
-Japanese dashi is usually made from kombu and what? | Katsuobushi (dried bonito flakes)
+Which country produces the most saffron: Iran, Spain or India? | Iran
+Japanese dashi is usually made from kombu seaweed and what? (Hint: it's dried, smoked fish shaved into flakes) | Katsuobushi (dried bonito flakes)
 Which cheese is traditional in cacio e pepe? | Pecorino Romano
 Which cheese is the base of tiramisu? | Mascarpone
-Béarnaise is a "daughter" of which mother sauce? | Hollandaise
-Name the five French mother sauces. | Béchamel, velouté, espagnole, hollandaise and tomato
+Béarnaise is a variation of which egg-yolk-and-butter sauce, the one on eggs Benedict? | Hollandaise
+Name three of the five French mother sauces. | Béchamel, velouté, espagnole, hollandaise and tomato
 What is the Maillard reaction? | Browning from amino acids and sugars reacting with heat
-Which grape is a Blanc de Blancs Champagne made from? | Chardonnay
-Which spirit is traditional in a Sazerac? | Rye whiskey (originally cognac)
+Blanc de blancs means "white from whites". Which white grape is it made from in Champagne? | Chardonnay
+Which spirit is traditional in a Sazerac, the New Orleans classic? (Hint: it's a kind of whiskey) | Rye whiskey (originally cognac)
 Which liqueur gives a margarita its orange note? | Triple sec, such as Cointreau
 What does the Scoville scale measure? | Chilli heat (capsaicin)
 What is miso made from? | Fermented soybeans (with salt and koji)
@@ -341,16 +341,16 @@ Which nut goes into a classic pesto genovese? | Pine nuts
 What turns black garlic black? | Weeks of gentle heat (slow Maillard browning)
 Calvados is a brandy made from which fruit? | Apples
 What is mirin? | A sweet Japanese rice wine used in cooking
-Bobotie is a national dish of which country? | South Africa
+Bobotie, spiced minced meat baked under an egg custard, is a national dish of which African country? | South Africa
 What is the spongy Ethiopian sourdough flatbread called? | Injera
-Which tiny grain is injera made from? | Teff
+Which tiny Ethiopian grain is injera made from? (Hint: four letters) | Teff
 Za'atar combines wild thyme, sesame and which tart red spice? | Sumac
 Which spice is the dried flower bud of a tree? | Cloves
 Mace is the lacy outer covering of which spice? | Nutmeg
 The grapefruit is a cross between a pomelo and what? | A sweet orange
 What is inside a burrata? | Stracciatella: shredded mozzarella soaked in cream
 Roquefort is aged in caves and made from which animal's milk? | Sheep
-Which compounds are mostly responsible for umami? | Glutamates
+MSG is the classic umami seasoning. What does the G stand for? | Glutamate (monosodium glutamate)
 Which Copenhagen restaurant has been named the world's best several times? | Noma
 What is a cooked mix of flour and fat used to thicken sauces? | A roux
 Bourbon or rye, sugar, bitters and an orange peel make which cocktail? | An old fashioned
@@ -358,20 +358,20 @@ Rum, lime and sugar shaken and strained make which cocktail? | A daiquiri
 What is pisco? | A grape brandy from Peru and Chile
 What does "brut" mean on a sparkling wine label? | Dry, with very little sugar
 What gives matcha its vivid green? | Shade-growing the tea, which boosts chlorophyll
-Which vegetable is the star of a soubise sauce? | Onions
+Which vegetable is the star of a soubise sauce: onions, mushrooms or leeks? | Onions
 What is beurre blanc? | A butter sauce emulsified with white wine, vinegar and shallots
 What does "confit" mean? | Slow-cooked and preserved in fat (or sugar)
 What is mochi made from? | Pounded glutinous rice
 Which Vietnamese sandwich uses a French-style baguette? | Bánh mì
-What are Venetian bar snacks served with wine called? | Cicchetti
+What are the small bar snacks served with wine in Venice called? (Hint: it sounds like "chee-KET-tee") | Cicchetti
 Which Spanish ham comes from black Iberian pigs fed on acorns? | Jamón ibérico de bellota
-What is the Japanese technique of salting and pressing pickles? | Tsukemono
+What does the Japanese word tsukemono mean? | Pickles (pickled vegetables)
 What is the difference between prosciutto crudo and cotto? | Crudo is cured raw; cotto is cooked
 Which country is the largest producer of vanilla? | Madagascar
 Which fruit is the most expensive spice, vanilla, derived from? | The seed pod of an orchid
 Which sugar is made by boiling the sap of a palm? | Jaggery (or palm sugar)
-In which country did the croissant's ancestor, the kipferl, originate? | Austria
-Which chilli was named the world's hottest by Guinness in 2023? | Pepper X
+The croissant's ancestor, the kipferl, came from which country: Austria, Germany or Switzerland? | Austria
+In 2023 Guinness named a new world's hottest chilli. What is it called? (Hint: it sounds like a superhero) | Pepper X
 # history History
 Who is the only US president to serve more than two terms? | Franklin D. Roosevelt
 Which treaty formally ended World War I with Germany? | The Treaty of Versailles
@@ -383,7 +383,7 @@ Who was the first emperor of a unified China? | Qin Shi Huang
 What was Gorbachev's policy of openness called? | Glasnost
 Which war ran from 1950 to 1953? | The Korean War
 Who ruled the Aztecs when Cortés arrived? | Moctezuma II
-Which Inca emperor did Pizarro capture in 1532? | Atahualpa
+Francisco Pizarro captured the emperor of which South American empire in 1532? | The Inca Empire (the emperor was Atahualpa)
 Which of Henry VIII's wives outlived him? | Catherine Parr
 Which city-state trained its boys in a brutal system called the agoge? | Sparta
 Which Carthaginian general crossed the Alps with war elephants? | Hannibal
@@ -407,11 +407,11 @@ What was the Aztec capital called? | Tenochtitlan
 Which explorer first reached India by sea from Europe, in 1498? | Vasco da Gama
 Which Norse explorer reached North America around 1000 AD? | Leif Erikson
 How many years did the Hundred Years' War actually last? | 116
-Which pharaoh built the Great Pyramid of Giza? | Khufu
+Which pharaoh built the Great Pyramid of Giza: Khufu, Tutankhamun or Ramesses II? | Khufu
 Which female pharaoh was often depicted wearing a false beard? | Hatshepsut
 Which chancellor unified Germany in 1871? | Otto von Bismarck
 Which gangster opened the Flamingo in Las Vegas in 1946? | Bugsy Siegel
-In which year did Nevada legalise casino gambling? | 1931
+In which decade did Nevada legalise casino gambling? | The 1930s (1931)
 Which country sold Alaska to the US in 1867? | Russia
 In which year was the Berlin Wall built? | 1961
 Which 1863 battle was the turning point of the American Civil War? | Gettysburg
@@ -427,41 +427,41 @@ Which city was the first capital of the United States under the Constitution? | 
 What was Prohibition, and when did it end? | The US alcohol ban, repealed in 1933
 Which ancient library was one of the largest in the world? | The Library of Alexandria
 # social Social work
-In which year did Jane Addams and Ellen Gates Starr open Hull House? | 1889
+In which decade did Jane Addams and Ellen Gates Starr open Hull House in Chicago? | The 1880s (1889)
 Which New York settlement house did Lillian Wald found? | The Henry Street Settlement
-Lillian Wald coined the term for which profession? | Public health nursing
-Which memoir did Jane Addams publish in 1910? | Twenty Years at Hull-House
-Who gave the 1915 speech "Is Social Work a Profession?" | Abraham Flexner
-In which year was NASW founded? | 1955
-In which year was the NASW Code of Ethics first adopted? | 1960
-Name the six core values in the NASW Code of Ethics. | Service, social justice, dignity and worth of the person, importance of human relationships, integrity, competence
+Lillian Wald coined the term for which profession: public health nursing or social casework? | Public health nursing
+Jane Addams's 1910 memoir is called Twenty Years at... what? | Hull-House
+Who gave the 1915 speech "Is Social Work a Profession?": Abraham Flexner or Mary Richmond? | Abraham Flexner
+In which decade was NASW founded? | The 1950s (1955)
+Was the NASW Code of Ethics first adopted in the 1940s, 1960s or 1980s? | The 1960s (1960)
+Name three of the six core values in the NASW Code of Ethics. | Service, social justice, dignity and worth of the person, importance of human relationships, integrity, competence
 Who proposed eight stages of psychosocial development? | Erik Erikson
 In Erikson's model, what is the central conflict of adolescence? | Identity vs. role confusion
 What is Erikson's final stage, in late adulthood? | Integrity vs. despair
 Who developed attachment theory? | John Bowlby
 Which procedure did Mary Ainsworth create to study attachment? | The Strange Situation
-Name Ainsworth's original three attachment styles. | Secure, anxious-avoidant and anxious-resistant (ambivalent)
+Name two of Ainsworth's original three attachment styles. | Secure, anxious-avoidant and anxious-resistant (ambivalent)
 Which fourth attachment style did Main and Solomon add? | Disorganised
 Who developed person-centred therapy? | Carl Rogers
 What are Rogers's three core conditions? | Empathy, unconditional positive regard and congruence
-Who developed the transtheoretical (stages of change) model? | James Prochaska and Carlo DiClemente
+Who developed the stages of change model: Prochaska and DiClemente, or Miller and Rollnick? | Prochaska and DiClemente
 Name the five stages of change in order. | Precontemplation, contemplation, preparation, action, maintenance
 In motivational interviewing, what does OARS stand for? | Open questions, Affirmations, Reflections, Summaries
 Who developed dialectical behaviour therapy? | Marsha Linehan
-Name DBT's four skills modules. | Mindfulness, distress tolerance, emotion regulation, interpersonal effectiveness
+Name two of DBT's four skills modules. | Mindfulness, distress tolerance, emotion regulation, interpersonal effectiveness
 Who is considered the father of cognitive therapy? | Aaron Beck
 Who developed Rational Emotive Behaviour Therapy? | Albert Ellis
-Name Bronfenbrenner's five systems. | Microsystem, mesosystem, exosystem, macrosystem, chronosystem
+Name three of Bronfenbrenner's five systems. | Microsystem, mesosystem, exosystem, macrosystem, chronosystem
 In Bronfenbrenner's model, what is the mesosystem? | The links between a person's microsystems, like home and school
 How many categories of adversity were in the original ACE study? | Ten
-In which year was the original CDC-Kaiser ACE study published? | 1998
+In which decade was the original CDC-Kaiser ACE study published? | The 1990s (1998)
 How many key principles are in SAMHSA's trauma-informed approach? | Six
-Name SAMHSA's six trauma-informed principles. | Safety; trustworthiness and transparency; peer support; collaboration and mutuality; empowerment, voice and choice; cultural, historical and gender issues
+Name three of SAMHSA's six trauma-informed principles. | Safety; trustworthiness and transparency; peer support; collaboration and mutuality; empowerment, voice and choice; cultural, historical and gender issues
 Which 1976 California case created a duty to warn or protect? | Tarasoff v. Regents of the University of California
 Which 1978 law protects Native American children's ties to their tribes in child welfare? | The Indian Child Welfare Act (ICWA)
-Which 1997 law sped up timelines for permanency in foster care? | The Adoption and Safe Families Act (ASFA)
-Which 2018 law let federal foster care funds pay for prevention services? | The Family First Prevention Services Act
-Which 1996 welfare reform law replaced AFDC with TANF? | The Personal Responsibility and Work Opportunity Reconciliation Act
+What does ASFA, the 1997 law that sped up permanency timelines in foster care, stand for? | The Adoption and Safe Families Act
+Which 2018 law let federal foster care funds pay for prevention services? (Hint: "Family ____") | The Family First Prevention Services Act
+Which president signed the 1996 welfare reform law that replaced AFDC with TANF? | Bill Clinton
 Which program did TANF replace? | AFDC (Aid to Families with Dependent Children)
 Which president launched the War on Poverty? | Lyndon B. Johnson
 In which year were Medicare and Medicaid signed into law? | 1965
@@ -472,13 +472,13 @@ Brown v. Board of Education cited whose famous doll studies? | Kenneth and Mamie
 What is the current edition of the DSM? | DSM-5-TR (2022)
 What is countertransference? | The worker's own emotional reaction to a client
 What is a dual relationship in social work ethics? | Having a second relationship with a client, such as social or business, beyond the professional one
-Who coined the term "cultural humility" in 1998? | Melanie Tervalon and Jann Murray-García
+In which decade was the term "cultural humility" coined? | The 1990s (1998, by Melanie Tervalon and Jann Murray-García)
 In which year did the 988 Suicide and Crisis Lifeline launch? | 2022
-Which scholar is most associated with the strengths perspective? | Dennis Saleebey
+Dennis Saleebey is most associated with which practice perspective? | The strengths perspective
 What is a warm handoff? | Introducing a client in person to the next provider instead of just giving a referral
 What does LMSW stand for? | Licensed Master Social Worker
 Who wrote Social Diagnosis (1917), an early casework text? | Mary Richmond
-What did the Charity Organization Societies call their home visitors? | Friendly visitors
+What did the Charity Organization Societies call their home visitors? (Hint: "f_______ visitors") | Friendly visitors
 What does SBIRT stand for? | Screening, Brief Intervention, and Referral to Treatment
 Which month is Social Work Month in the US? | March
 # skid Skidmore College
@@ -486,7 +486,7 @@ Skidmore College is in which city? | Saratoga Springs, New York
 What are Skidmore's athletic teams called? | The Thoroughbreds
 What is Skidmore's motto? | Creative Thought Matters
 Who founded the school that became Skidmore? | Lucy Skidmore Scribner
-Skidmore began in 1903 under what name? | The Young Women's Industrial Club
+Skidmore began in 1903 as a club for whom? | Young women (the Young Women's Industrial Club)
 In which decade did Skidmore start admitting men? | The 1970s (1971)
 What is the name of Skidmore's art museum? | The Tang (Frances Young Tang Teaching Museum)
 Which nearby artists' retreat has hosted writers like Sylvia Plath and Truman Capote? | Yaddo

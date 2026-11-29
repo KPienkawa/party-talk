@@ -31,7 +31,11 @@ Icebreaker (`ICE`) and Diving deep (`DEEP`) prompts are JS arrays inside `app.ht
 
 ## Publishing
 
-Live site (what friends use): https://kpienkawa.github.io/party-talk/ served by GitHub Pages from `main` branch `/docs` of github.com/KPienkawa/party-talk. To ship: `python build.py --test`, commit, push. Pages redeploys in about a minute; phones may cache the old page for up to ~10 minutes.
+Live site (what friends use): https://ambienthours.vercel.app (Vercel project `ambienthours`). To ship: `python build.py --test`, then `python deploy.py`, which uploads `docs/` (as `public/`) plus `vercel/middleware.js` through the Vercel API (no CLI or Node needed). It needs a token in `VERCEL_TOKEN` or `~/.vercel-token`; never commit it.
+
+The Vercel site is behind a 4-digit passcode gate (`vercel/middleware.js`, server-side). The code is only in the Vercel env var `PARTY_CODE` (set it with `PARTY_CODE=1234 python deploy.py`); never write it into the repo, which is public. Signing in sets an HttpOnly cookie for a year. `og.png`, the icons and the manifest stay public so link previews work. `/logout` signs a device out. Phones may cache the old page for up to ~10 minutes.
+
+The older GitHub Pages copy (https://kpienkawa.github.io/party-talk/, from `main` `/docs` of github.com/KPienkawa/party-talk) only updates on push.
 
 Mobile support target includes iOS 15 Safari: avoid `light-dark()`, `color-mix()` without a fallback, the standalone `translate` property, and `requestSubmit()` without a fallback. Inputs stay at 16px so iOS doesn't zoom on focus.
 

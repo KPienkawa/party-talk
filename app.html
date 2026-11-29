@@ -380,6 +380,9 @@ const saveUi=()=>LS.set('ui',ui);
 hot?.snapshot?.(()=>JSON.parse(JSON.stringify(ui)));
 const prevSeen=Number(LS.get('seen',0))||Date.now();
 let me=String(LS.get('me','')||'').slice(0,40);
+/* on the Vercel site, the sign-in page leaves the guest's name in a pt_name cookie */
+const signedName=(()=>{const m=document.cookie.match(/(?:^|; )pt_name=([^;]*)/);try{return m?decodeURIComponent(m[1]).replace(/[<>]/g,'').trim().slice(0,40):''}catch(e){return ''}})();
+if(!me&&signedName){me=signedName;LS.set('me',me)}
 
 let wTimer=null,writing=false,again=false;
 function saveParty(){clearTimeout(wTimer);wTimer=setTimeout(()=>{wTimer=null;flush()},350)}
@@ -596,6 +599,16 @@ addEventListener('keydown',e=>{const tag=document.activeElement?.tagName||'';con
 function renderAll(){renderTheme();renderGuests();renderScores();renderMusic();renderComposer();renderBoard()}
 showTab(location.hash.slice(1)||ui.tab);renderTrivia();renderDeck('ice');renderDeck('deep');renderAll();footer();
 setInterval(()=>{if(ui.tab==='chat')renderBoard()},60000);
+
+/* ---------- tonight's guests from the sign-in page (Vercel site only) ----------
+   Each name is added to an empty guest slot once; if the host clears it, it stays cleared. */
+async function pullGuests(checkIn){if(db||window.claude||!signedName)return;
+  try{const r=await fetch('/guests',{method:checkIn?'POST':'GET',cache:'no-store',credentials:'same-origin'});if(!r.ok)return;
+    const j=await r.json(),names=(Array.isArray(j.names)?j.names:[]).map(x=>String(x).replace(/[<>]/g,'').trim().slice(0,40)).filter(Boolean);
+    const added=new Set((LS.get('gadded',[])||[]).map(String)),have=new Set(party.players.map(p=>p.toLowerCase()));let changed=false;
+    for(const n of names){const k=n.toLowerCase();if(added.has(k))continue;added.add(k);if(have.has(k))continue;const i=party.players.indexOf('');if(i<0)break;party.players[i]=n;have.add(k);changed=true}
+    LS.set('gadded',[...added].slice(-200));if(changed){saveParty();renderGuests();renderScores()}}catch(e){}}
+pullGuests(true);setInterval(()=>{if(!document.hidden)pullGuests(false)},15000);
 
 /* ---------- shared data, when this page runs inside Claude ---------- */
 (async()=>{

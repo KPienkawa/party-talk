@@ -1,15 +1,15 @@
 """Build Party Talk.
 
-  python build.py            -> writes index.html (Claude artifact page) and docs/index.html (GitHub Pages site)
+  python build.py            -> writes index.html (Claude artifact page) and site/index.html (Vercel site); docs/ is only a redirect for the old GitHub Pages link
   python build.py --test     -> also loads the site in headless Edge and prints a RESULT line (errs=[] means OK)
-  python build.py --assets   -> also re-renders docs/ icons and the link-preview image with headless Edge
+  python build.py --assets   -> also re-renders site/ icons and the link-preview image with headless Edge
 """
 import json, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-DOCS = os.path.join(ROOT, 'docs')
+DOCS = os.path.join(ROOT, 'site')
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
-SITE_URL = 'https://kpienkawa.github.io/party-talk/'
+SITE_URL = 'https://ambienthours.vercel.app/'
 DESC = 'Trivia, icebreakers, deeper questions, playlists and talk for Ambient Hours Sunday nights.'
 BG = '#1e1533'
 
@@ -70,14 +70,18 @@ head = f'''<!doctype html>
 <body>
 '''
 site = head + body + '\n</body>\n</html>\n'
-write('docs/index.html', site)
+write('site/index.html', site)
 write('docs/.nojekyll', '')
-write('docs/manifest.webmanifest', json.dumps({
+REDIRECT = '<!doctype html><meta charset="utf-8"><title>Party Talk</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=' + SITE_URL + '"><link rel="canonical" href="' + SITE_URL + '"><script>location.replace("' + SITE_URL + '"+location.hash)</script><p>Party Talk has moved to <a href="' + SITE_URL + '">' + SITE_URL + '</a></p>\n'
+# the old GitHub Pages link (served from docs/) only forwards to the passcode-protected Vercel site
+write('docs/index.html', REDIRECT)
+write('docs/404.html', REDIRECT)
+write('site/manifest.webmanifest', json.dumps({
     'name': 'Party Talk', 'short_name': 'Party Talk', 'start_url': './', 'scope': './',
     'display': 'standalone', 'background_color': BG, 'theme_color': BG,
     'icons': [{'src': 'icon-192.png', 'sizes': '192x192', 'type': 'image/png'},
               {'src': 'icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any maskable'}]}, indent=2))
-print('built index.html and docs/')
+print('built index.html, site/ and the docs/ redirect')
 
 # 3. icons and link preview, drawn as HTML and screenshotted
 if '--assets' in sys.argv:
